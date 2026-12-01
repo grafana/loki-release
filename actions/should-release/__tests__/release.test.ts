@@ -98,7 +98,7 @@ describe('release', () => {
         'v1.3.1': {
           name: 'v1.3.1',
           sha: 'abs123'
-        } as GitHubTag
+        }
       },
       version = defaultNextVersion
     ): void => {
@@ -156,7 +156,7 @@ describe('release', () => {
         'v1.3.1': {
           name: 'v1.3.1',
           sha: 'abs123'
-        } as GitHubTag
+        }
       }
       setup(defaultFooter, tags)
 
@@ -169,7 +169,7 @@ describe('release', () => {
         'v1.3.1': {
           name: 'v1.3.1',
           sha: 'abs123'
-        } as GitHubTag
+        }
       }
       setup(defaultFooter, tags, Version.parse('1.4.0-rc.1'))
 
@@ -183,11 +183,11 @@ describe('release', () => {
         'v1.3.1': {
           name: 'v1.3.1',
           sha: 'abs123'
-        } as GitHubTag,
+        },
         'v1.4.1': {
           name: 'v1.4.1',
           sha: 'def456'
-        } as GitHubTag
+        }
       }
       setup(defaultFooter, tags)
 
