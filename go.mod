@@ -3,7 +3,7 @@ module github.com/grafana/loki-release
 go 1.26.0
 
 require (
-	github.com/hashicorp/go-uuid v1.0.3
+	github.com/hashicorp/go-uuid v1.0.4
 	github.com/stretchr/testify v1.12.1
 )
 
