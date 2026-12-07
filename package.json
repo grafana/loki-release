@@ -73,7 +73,7 @@
     "@actions/tool-cache": "3.0.1",
     "chalk": "4.1.2",
     "figures": "3.2.0",
-    "release-please": "grafana/release-please#7d1d0e77d695d53317d2a01696836ce02449da46"
+    "release-please": "grafana/release-please#06a99c7aa8a9af3a6dcf69b607a0ffe773f85c3f"
   },
   "devDependencies": {
     "@types/jest": "30.0.0",
