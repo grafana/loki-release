@@ -71,7 +71,7 @@
     "@actions/core": "2.0.3",
     "@actions/exec": "2.0.0",
     "@actions/tool-cache": "3.0.1",
-    "chalk": "4.1.2",
+    "chalk": "6.0.1",
     "figures": "3.2.0",
     "release-please": "grafana/release-please#06a99c7aa8a9af3a6dcf69b607a0ffe773f85c3f"
   },
