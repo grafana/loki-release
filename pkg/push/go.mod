@@ -2,7 +2,7 @@ module github.com/grafana/loki-release/pkg/push
 
 go 1.25.13
 
-toolchain go1.26.11
+toolchain go1.27.5
 
 require (
 	github.com/hashicorp/go-uuid v1.0.4
