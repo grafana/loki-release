@@ -5,7 +5,7 @@
   "scripts": {
     "all": "yarn run workflows && yarn run format:write && yarn run lint && yarn run test && yarn run coverage && yarn run actions",
     "bundle": "yarn run format:write && yarn run actions",
-    "ci-test": "jest",
+    "ci-test": "NODE_OPTIONS=--experimental-vm-modules jest",
     "coverage": "make-coverage-badge --output-path ./badges/coverage.svg",
     "format:check": "prettier --check **/*.ts",
     "format:write": "prettier --write **/*.ts",
@@ -17,7 +17,7 @@
     "actions:push-images": "ncc build actions/push-images/src/index.ts --license licenses.txt --out actions/push-images/dist",
     "actions:should-release": "ncc build actions/should-release/src/index.ts --license licenses.txt --out actions/should-release/dist",
     "prepare": "husky install",
-    "test": "jest",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest",
     "workflows": "make release-workflows"
   },
   "repository": {
@@ -101,6 +101,9 @@
   },
   "//": [
     "resolutions:",
+    "css-what@npm:^6.1.0: Bump transitive dependency of `css-select` (via `release-please`) - can be removed once `css-select` asks for `css-what >= 8.1.0`. css-what 8 is ESM-only, so the `test` and `ci-test` scripts set `--experimental-vm-modules` to let Jest `require()` it",
+    "glob@npm:^7.1.3: Bump transitive dependency of `rimraf` (via `eslint`) - can be removed once `rimraf` asks for `glob >= 14.0.6`",
+    "glob@npm:^7.1.6: Bump transitive dependency of `code-suggester` (via `release-please`) - can be removed once `code-suggester` asks for `glob >= 14.0.6`",
     "glob@npm:^10.4.1: Bump transitive dependency of `test-exclude` - can be removed once `test-exclude` asks for `glob >= 14.0.6`",
     "glob@npm:^13.0.6: Bump transitive dependency of `jest` - can be removed once `jest` asks for `glob >= 14.0.6`",
     "minimatch@npm:^10.2.2: Bump transitive dependency of `test-exclude` - can be removed once `test-exclude` asks for `minimatch >= 11.0.9`",
@@ -108,6 +111,9 @@
   ],
   "resolutions": {
     "underscore": "1.13.8",
+    "css-what@npm:^6.1.0": "^8.1.0",
+    "glob@npm:^7.1.3": "^14.0.6",
+    "glob@npm:^7.1.6": "^14.0.6",
     "glob@npm:^10.4.1": "^14.0.6",
     "glob@npm:^13.0.6": "^14.0.6",
     "minimatch@npm:^10.2.2": "^11.0.9",
