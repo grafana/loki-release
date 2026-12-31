@@ -90,7 +90,7 @@
     "eslint-plugin-prettier": "5.5.7",
     "husky": "9.1.7",
     "jest": "30.5.2",
-    "js-yaml": "4.3.2",
+    "js-yaml": "4.3.3",
     "lint-staged": "17.6.2",
     "make-coverage-badge": "1.2.0",
     "prettier": "3.9.10",
